@@ -131,3 +131,16 @@ a.action::selection,button.action::selection,a.action *::selection{background:tr
 .hub-hero .hero-links a.action.primary:hover{background:#173b85!important}
 .hub-hero .hero-links a.action.secondary:hover{background:#edf3ff!important}
 .hub-hero .hero-links a.action:focus-visible{outline:3px solid #f59e0b!important;outline-offset:3px!important}
+
+/* Integrated transformations activity. */
+.transformations-active .app{grid-template-columns:minmax(0,1fr)}
+.transformations-active .app>aside{display:none}
+.transformations-active .app>main{max-width:1600px;padding:14px 20px 20px}
+.transformations-active .app>main>.exam-tabs{margin-bottom:9px;padding-bottom:9px}
+.transformation-launch{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:0 3px 8px}
+.transformation-launch h2{font-size:1.1rem;margin:0}
+.transformation-launch a{font-size:.86rem;color:#2761c8;text-decoration:underline;text-underline-offset:3px}
+#transformationsFrame{display:block;width:100%;height:calc(100dvh - 125px);min-height:620px;border:1px solid var(--line);border-radius:14px;background:#f4f7f7}
+@media(max-width:650px){.transformations-active .app>main{padding:8px}.transformation-launch h2{font-size:1rem}#transformationsFrame{height:calc(100dvh - 145px);min-height:600px}.transformations-active .exam-tabs{gap:2px}.transformations-active .exam-tab{padding:8px}}
+/* The navigation tab already identifies this activity; omit the duplicate heading. */
+#transformationsFrame{height:calc(100dvh - 92px)}

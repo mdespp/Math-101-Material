@@ -770,7 +770,10 @@ function initFoundations(){
 function switchExam(n){
   const foundations=String(n)==='foundations';
   const calculator=String(n)==='calculator';
-  const hubPages={home:'homePage',exams:'examsPage',syllabus:'syllabusPage'};
+  const hubPages={home:'homePage',exams:'examsPage',syllabus:'syllabusPage',transformations:'transformationsPage'};
+  document.body.classList.toggle('transformations-active',String(n)==='transformations');
+  if(String(n)==='transformations'){const frame=$('transformationsFrame');if(!frame.getAttribute('src'))frame.src=frame.dataset.src;}
+  const desiredHash='#'+n;if(location.hash!==desiredHash)history.replaceState(null,'',desiredHash);
   const hub=Object.prototype.hasOwnProperty.call(hubPages,String(n));
   Object.values(hubPages).forEach(id=>$(id).hidden=hubPages[n]!==id);
   $('gradeCalculator').hidden=!calculator;
@@ -803,7 +806,7 @@ $('showSolution').addEventListener('click',()=>{
 rebuildSidebar(); updateProgress(); loadType(0);
 
 initFoundations();
-switchExam('home');
+switchExam(['home','exams','syllabus','calculator','transformations'].includes(location.hash.slice(1))?location.hash.slice(1):'home');
 
 // Syllabus-based course grade calculator (client-side only; no scores are sent anywhere).
 (function initGradeCalculator(){

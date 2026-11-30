@@ -7,7 +7,7 @@
 <title>MATH 101 | Study Hub</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-<link rel="stylesheet" href="styles.css?v=hub-4">
+<link rel="stylesheet" href="styles.css?v=transformations-1">
 </head>
 <body>
 <div class="app">
@@ -26,7 +26,12 @@
       <button class="exam-tab" data-exam="exams" type="button">Exams</button>
       <button class="exam-tab" data-exam="syllabus" type="button">Course Info</button>
       <button class="exam-tab" data-exam="calculator" type="button">Grade Calculator</button>
+      <button class="exam-tab" data-exam="transformations" type="button">Transformations</button>
     </nav>
+    <section id="transformationsPage" class="hub-section" hidden>
+      
+      <iframe id="transformationsFrame" title="Interactive graph transformations and exam practice" data-src="transformations/?embedded=1" loading="lazy"></iframe>
+    </section>
     <section id="homePage" class="hub-section" hidden>
       <div class="hub-hero"><div class="eyebrow">MATH 101 · SECTIONS 12 &amp; 29</div><h2>Course resources</h2><p>Exam PDFs, practice questions, course essentials, and links—all in one place.</p><div class="hero-links">
 <a class="action primary" href="https://brightspace.cuny.edu/" target="_blank" rel="noopener noreferrer">Brightspace ↗</a>
@@ -208,6 +213,6 @@ window.MathJax = {
 };
 </script>
 <script defer src="vendor/tex-svg.js"></script>
-<script defer src="script.js?v=hub-1"></script>
+<script defer src="script.js?v=transformations-1"></script>
 </body>
 </html>
